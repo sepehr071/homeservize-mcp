@@ -1,0 +1,107 @@
+{
+  "catalog": [
+    {
+      "name": "نظافت و پذیرایی",
+      "subCategories": [
+        {
+          "subCategoryTitle": null,
+          "serviceList": [
+            {
+              "serviceTitle": "قیمت نظافت منزل",
+              "serviceName": "house-cleaning"
+            },
+            {
+              "serviceTitle": "قیمت نظافت دوره ای",
+              "serviceName": "house-cleaning-interval"
+            }
+          ]
+        },
+        {
+          "subCategoryTitle": "نظافت منزل و محل کار",
+          "serviceList": [
+            {
+              "serviceTitle": "قیمت نظافت منزل",
+              "serviceName": "house-cleaning"
+            },
+            {
+              "serviceTitle": "قیمت نظافت شرکت و محل کار",
+              "serviceName": "office-cleaning"
+            }
+          ]
+        },
+        {
+          "subCategoryTitle": "قالیشویی و خشکشویی",
+          "serviceList": [
+            {
+              "serviceTitle": "قیمت قالیشویی",
+              "serviceName": "carpet-cleaning"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "لوله کشی و تاسیسات",
+      "subCategories": [
+        {
+          "subCategoryTitle": "سرمایشی",
+          "serviceList": [
+            {
+              "serviceTitle": "قیمت نصب کولر گازی و اسپلیت",
+              "serviceName": "install-gas-cooler"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "house-cleaning": {
+    "title": "نظافت منزل",
+    "name": "house-cleaning",
+    "servicePriceTitle": "قیمت نظافت منزل در پاییز 1405 چقدر است؟",
+    "servicePrices": [
+      {
+        "title": "همیار نظافتچی آقا 4 ساعته",
+        "price": "1,300,000 تومان"
+      },
+      {
+        "title": "هر ساعت اضافه همیار نظافتچی آقا",
+        "price": "160,000 تومان"
+      }
+    ]
+  },
+  "install-gas-cooler": {
+    "title": "نصب کولر گازی",
+    "name": "install-gas-cooler",
+    "servicePriceTitle": "قیمت نصب کولر گازی در پاییز 1405 چقدر است؟",
+    "servicePrices": [
+      {
+        "title": "نصب پایه دیواری یونیت خارجی",
+        "price": "1,000,000 الی 1,200,000 تومان"
+      },
+      {
+        "title": "نصب کولر گازی 12000",
+        "price": "3,800,000 تومان"
+      }
+    ]
+  },
+  "carpet-cleaning": {
+    "title": "قالیشویی",
+    "name": "carpet-cleaning",
+    "servicePriceTitle": "قیمت قالیشویی در پاییز 1405 چقدر است؟",
+    "servicePrices": [
+      {
+        "title": "قالیشویی و شستشوی فرش ماشینی (متر مربع)",
+        "price": "100,000 تومان"
+      },
+      {
+        "title": "لکه برداری فرش(متر مربع)",
+        "price": "توافقی"
+      },
+      {
+        "title": "خشکشویی چمن مصنوعی زیر ۵۰ متر",
+        "price": "4,000,000 تومان"
+      }
+    ]
+  }
+}
