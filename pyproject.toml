@@ -3,6 +3,8 @@ name = "homeservize-mcp"
 version = "0.1.0"
 description = "Read-only MCP server for public HomeServize services, prices, coverage, and providers."
 readme = "README.md"
+license = "PolyForm-Noncommercial-1.0.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = ["mcp>=2.2,<3", "httpx>=0.27,<1", "pydantic>=2,<3"]
 

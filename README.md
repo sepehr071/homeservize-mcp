@@ -4,7 +4,7 @@ HomeServize MCP (`homeservize-mcp`) is an unofficial, read-only Model Context Pr
 
 ![HomeServize MCP for Iranian home service prices, city coverage, and provider listings](assets/banner.png)
 
-[Quick start](#quick-start) · [Tools](#tools) · [Example prompts](#example-prompts) · [راهنمای فارسی](#راهنمای-فارسی) · [FAQ](#faq)
+[Quick start](#quick-start) · [Tools](#tools) · [Example prompts](#example-prompts) · [راهنمای فارسی](#راهنمای-فارسی) · [FAQ](#faq) · [License](#license)
 
 ## For AI agents
 
@@ -83,15 +83,6 @@ Use published prices as estimates. The service page may state a Jalali season an
 
 A card shows a provider listed on the public service city page. `listed_count` counts the cards found on that page. Contact or booking options are on HomeServize's site.
 
-## Sources
-
-The server reads the public service index and service pages. General pages supply the price and condition sections. City pages supply neighborhood links and public provider cards.
-
-- [HomeServize service and price index](https://m.homeservize.com/service)
-- [House cleaning prices and conditions](https://m.homeservize.com/house-cleaning)
-- [House cleaning in Tehran](https://m.homeservize.com/house-cleaning/tehran)
-- [AC installation in Karaj](https://m.homeservize.com/install-gas-cooler/karaj)
-
 ## Development
 
 Run from the project directory.
@@ -105,4 +96,6 @@ uv build
 
 The tests use local fixtures and do not call HomeServize.
 
-Brand mark from the [provider’s Café Bazaar listing](https://cafebazaar.ir/app/com.homeservize.customerapp).
+## License
+
+Licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). For commercial licensing, contact [Sepehr Radmard](https://github.com/sepehr071).
